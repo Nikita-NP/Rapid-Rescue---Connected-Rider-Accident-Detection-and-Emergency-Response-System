@@ -1,0 +1,8 @@
+{
+  "feature_engineering": [
+    "Acceleration_Magnitude",
+    "Gyroscope_Magnitude",
+    "G_Force"
+  ],
+  "imputation": "None; invalid live rows are quarantined"
+}

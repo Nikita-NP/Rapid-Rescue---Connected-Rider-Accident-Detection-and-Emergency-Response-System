@@ -1,0 +1,109 @@
+{
+  "data_provenance": "User-provided road_accident_imu_dataset_8000.csv; external source provenance was not independently verified in this build environment.",
+  "rows": 8000,
+  "train_rows": 6400,
+  "test_rows": 1600,
+  "class_distribution": {
+    "0": 7000,
+    "1": 1000
+  },
+  "selection_data": "Four-fold cross-validated training split only",
+  "champion": "LogisticRegression",
+  "candidate_validation_metrics": {
+    "LogisticRegression": {
+      "threshold": 0.08000000000000002,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          5600,
+          0
+        ],
+        [
+          0,
+          800
+        ]
+      ]
+    },
+    "RandomForest": {
+      "threshold": 0.08000000000000002,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          5600,
+          0
+        ],
+        [
+          0,
+          800
+        ]
+      ]
+    },
+    "GradientBoosting": {
+      "threshold": 0.05,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          5600,
+          0
+        ],
+        [
+          0,
+          800
+        ]
+      ]
+    },
+    "ExtraTrees": {
+      "threshold": 0.16000000000000003,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "false_negatives": 0,
+      "confusion_matrix": [
+        [
+          5600,
+          0
+        ],
+        [
+          0,
+          800
+        ]
+      ]
+    }
+  },
+  "untouched_test_metrics": {
+    "threshold": 0.08000000000000002,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "false_negatives": 0,
+    "confusion_matrix": [
+      [
+        1400,
+        0
+      ],
+      [
+        0,
+        200
+      ]
+    ]
+  }
+}

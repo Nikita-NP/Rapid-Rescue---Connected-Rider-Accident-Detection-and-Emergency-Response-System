@@ -1,0 +1,38 @@
+project_name: Rapid Rescue
+project_version: 5.0.0
+display_timezone: Asia/Kolkata
+gravity_constant_m_s2: 9.80665
+sensor_interval_seconds: 1.0
+normal_speed_kmh: 40.0
+speed_variation_kmh: 2.0
+scheduled_impact_sequence: 16
+stream_trigger_seconds: 2
+watermark_seconds: 10
+confirmation_seconds: 15
+alert_cooldown_seconds: 60
+transport_speed_kmh: 40.0
+rider_route_target_km: 5.0
+rider_route_minimum_km: 2.5
+rider_route_timeout_seconds: 4
+rider_route_total_budget_seconds: 12
+ambulance_notified_seconds: 5
+ambulance_en_route_seconds: 25
+ambulance_arrived_seconds: 8
+patient_boarding_seconds: 12
+arrival_threshold_km: 0.1
+overpass_total_budget_seconds: 45
+overpass_request_timeout_seconds: 12
+hospital_retry_seconds: 10
+hospital_cache_max_age_days: 30
+hospital_cache_search_radius_km: 25
+osrm_timeout_seconds: 6
+osrm_table_url: https://router.project-osrm.org/table/v1/driving/
+osrm_route_url: https://router.project-osrm.org/route/v1/driving/
+osrm_table_batch_size: 20
+osrm_max_candidates_for_ranking: 60
+osrm_routing_retries: 1
+osrm_retry_backoff_seconds: 0.4
+streamlit_port: 8501
+spark:
+  master: local[2]
+  shuffle_partitions: 2

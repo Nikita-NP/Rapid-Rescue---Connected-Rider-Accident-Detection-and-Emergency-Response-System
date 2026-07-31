@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Sofiya login",
+    "status": "PASS",
+    "detail": "authenticated"
+  },
+  {
+    "name": "Nikita login",
+    "status": "PASS",
+    "detail": "authenticated"
+  },
+  {
+    "name": "Bidirectional link",
+    "status": "PASS",
+    "detail": "linked"
+  },
+  {
+    "name": "First 15 readings normal",
+    "status": "PASS",
+    "detail": "normal"
+  },
+  {
+    "name": "Reading 16 is impact-like",
+    "status": "PASS",
+    "detail": "impact"
+  },
+  {
+    "name": "Impact occurs once",
+    "status": "PASS",
+    "detail": "single impact"
+  },
+  {
+    "name": "Realistic movement near 40 km/h",
+    "status": "PASS",
+    "detail": "average movement 10.98 metres/second"
+  },
+  {
+    "name": "Champion model detects reading 16",
+    "status": "PASS",
+    "detail": "normal max 0.004; impact 1.000 >= 0.08"
+  },
+  {
+    "name": "I AM SAFE resumes same ride",
+    "status": "PASS",
+    "detail": "same ride resumed and partner received no alert"
+  },
+  {
+    "name": "Sofiya emergency reaches Nikita",
+    "status": "PASS",
+    "detail": "SOFIYA01 -> NIKITA01"
+  },
+  {
+    "name": "Nikita emergency reaches Sofiya",
+    "status": "PASS",
+    "detail": "NIKITA01 -> SOFIYA01"
+  },
+  {
+    "name": "Transport route reaches hospital",
+    "status": "PASS",
+    "detail": "153 one-second points with monotonic remaining distance"
+  },
+  {
+    "name": "Route-aware hospital ranking",
+    "status": "PASS",
+    "detail": "selected by 3.10 km road route instead of straight-line nearest"
+  },
+  {
+    "name": "Live OpenStreetMap hospital lookup",
+    "status": "SKIPPED",
+    "detail": "network unavailable or OSM did not respond: No verified nearby hospital could be confirmed from live OpenStreetMap or a recent authentic OpenStreetMap cache: OpenStreetMap lookup time budget exceeded"
+  },
+  {
+    "name": "pyspark import",
+    "status": "SKIPPED",
+    "detail": "not installed in this build environment: No module named 'pyspark'"
+  },
+  {
+    "name": "streamlit import",
+    "status": "SKIPPED",
+    "detail": "not installed in this build environment: No module named 'streamlit'"
+  },
+  {
+    "name": "pyarrow import",
+    "status": "SKIPPED",
+    "detail": "not installed in this build environment: No module named 'pyarrow'"
+  },
+  {
+    "name": "pydeck import",
+    "status": "SKIPPED",
+    "detail": "not installed in this build environment: No module named 'pydeck'"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "project": "Rapid Rescue \u2014 Connected Rider Emergency Response",
+  "version": "5.0.0",
+  "accounts": [
+    {
+      "name": "Sofiya",
+      "rider_id": "SOFIYA01",
+      "password": "RideGuard@123",
+      "linked_to": "Nikita"
+    },
+    {
+      "name": "Nikita",
+      "rider_id": "NIKITA01",
+      "password": "RideGuard@456",
+      "linked_to": "Sofiya"
+    }
+  ],
+  "impact_sequence": 16,
+  "confirmation_seconds": 15,
+  "normal_speed_kmh": 40,
+  "hospital_policy": "Live or recently cached named OpenStreetMap hospital only; no unverified static facility list.",
+  "verification_counts": {
+    "PASS": 17,
+    "FAIL": 0,
+    "SKIPPED": 1
+  },
+  "target_runtime_tests": "Run scripts/verify_system.py after setup.",
+  "clean_state": {
+    "active_ride": false,
+    "active_alert": false,
+    "transport_running": false,
+    "runtime_database_included": false,
+    "temporary_stream_files": false
+  },
+  "project_version": "5.0.0",
+  "route_aware_hospital_selection": true,
+  "hospital_ranking": "OSRM road distance and estimated duration",
+  "build_name": "Rapid Rescue Final Road Ready",
+  "hospital_discovery": "OpenStreetMap Overpass",
+  "linked_users": [
+    "Sofiya",
+    "Nikita"
+  ],
+  "twilio_required": false,
+  "clean_initial_state": true,
+  "executed_core_tests": 17,
+  "session_scoped_live_dashboard": true,
+  "partner_emergency_summary_persists_until_logout": true,
+  "historical_alerts_hidden_after_relogin": true,
+  "immediate_sqlite_history_fallback": true,
+  "raw_tracebacks_hidden": true,
+  "display_timezone": "Asia/Kolkata",
+  "road_aligned_rider_route": true,
+  "shortest_ambulance_route": true,
+  "realistic_emergency_stage_timing": true,
+  "family_details_page": true,
+  "streamlit_toolbar_hidden": true,
+  "automatic_timeout_popup_transition": true,
+  "map_marker_sizes_reduced": true
+}

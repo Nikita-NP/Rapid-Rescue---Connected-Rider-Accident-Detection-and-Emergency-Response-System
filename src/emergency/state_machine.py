@@ -1,0 +1,23 @@
+"""Allowed RideGuard workflow transitions."""
+from __future__ import annotations
+
+ALLOWED: dict[str, set[str]] = {
+    "IDLE": {"RIDING"},
+    "RIDING": {"WAITING_FOR_CONFIRMATION", "EMERGENCY_CONFIRMED", "RIDE_COMPLETED", "DEGRADED"},
+    "WAITING_FOR_CONFIRMATION": {"ALERT_CANCELLED", "EMERGENCY_CONFIRMED", "DEGRADED"},
+    "ALERT_CANCELLED": {"RIDING"},
+    "EMERGENCY_CONFIRMED": {"HOSPITAL_SEARCHING", "DEGRADED"},
+    "HOSPITAL_SEARCHING": {"HOSPITAL_SELECTED", "DEGRADED"},
+    "HOSPITAL_SELECTED": {"NOTIFICATIONS_CREATED", "DEGRADED"},
+    "NOTIFICATIONS_CREATED": {"AMBULANCE_EN_ROUTE", "DEGRADED"},
+    "AMBULANCE_EN_ROUTE": {"PATIENT_PICKED_UP", "TRANSPORTING_TO_HOSPITAL", "DEGRADED"},
+    "PATIENT_PICKED_UP": {"TRANSPORTING_TO_HOSPITAL", "DEGRADED"},
+    "TRANSPORTING_TO_HOSPITAL": {"ARRIVED_AT_HOSPITAL", "DEGRADED"},
+    "ARRIVED_AT_HOSPITAL": {"EMERGENCY_RESOLVED"},
+    "EMERGENCY_RESOLVED": {"RIDE_COMPLETED"},
+}
+
+
+def validate_transition(previous: str, new: str) -> None:
+    if new not in ALLOWED.get(previous, set()):
+        raise ValueError(f"Invalid transition: {previous} -> {new}")

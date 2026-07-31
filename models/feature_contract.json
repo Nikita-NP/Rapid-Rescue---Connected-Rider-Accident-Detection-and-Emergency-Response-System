@@ -1,0 +1,41 @@
+{
+  "feature_contract_version": "4.0.0",
+  "features": [
+    "Acc_X",
+    "Acc_Y",
+    "Acc_Z",
+    "Gyro_X",
+    "Gyro_Y",
+    "Gyro_Z",
+    "Speed",
+    "Acceleration_Magnitude",
+    "Gyroscope_Magnitude",
+    "G_Force"
+  ],
+  "dtypes": {
+    "Acc_X": "float64",
+    "Acc_Y": "float64",
+    "Acc_Z": "float64",
+    "Gyro_X": "float64",
+    "Gyro_Y": "float64",
+    "Gyro_Z": "float64",
+    "Speed": "float64",
+    "Acceleration_Magnitude": "float64",
+    "Gyroscope_Magnitude": "float64",
+    "G_Force": "float64"
+  },
+  "gravity_constant_m_s2": 9.80665,
+  "target": "Crash_Label",
+  "model_version": "4.0.0",
+  "threshold": 0.08000000000000002,
+  "excluded_metadata": [
+    "Ride_ID",
+    "Rider_ID",
+    "Latitude",
+    "Longitude",
+    "Timestamp",
+    "Scenario",
+    "Scenario_Phase",
+    "Event_ID"
+  ]
+}

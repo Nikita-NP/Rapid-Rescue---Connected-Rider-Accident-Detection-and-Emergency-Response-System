@@ -1,0 +1,13 @@
+numpy==2.0.2
+pandas==2.2.2
+scikit-learn==1.8.0
+joblib==1.5.3
+pyspark==3.5.8
+pyarrow==18.1.0
+streamlit==1.49.1
+streamlit-js-eval==0.1.7
+pydeck==0.9.1
+requests==2.32.4
+PyYAML==6.0.2
+psutil==7.0.0
+pytest==8.3.5
